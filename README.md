@@ -1,9 +1,10 @@
 # ichava/icon-sets-phosphor
 
-[![Packagist](https://img.shields.io/packagist/v/ichava/icon-sets-phosphor)](https://packagist.org/packages/ichava/icon-sets-phosphor)
 [![Tests](https://github.com/ichava/icon-sets-phosphor/actions/workflows/tests.yml/badge.svg)](https://github.com/ichava/icon-sets-phosphor/actions/workflows/tests.yml)
 [![Static analysis](https://github.com/ichava/icon-sets-phosphor/actions/workflows/code-quality.yml/badge.svg)](https://github.com/ichava/icon-sets-phosphor/actions/workflows/code-quality.yml)
 [![License MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+No registry badge: `ichava/icon-sets-phosphor` is not on Packagist, and installs come from the GitHub tags.
 
 > Phosphor Icons for the Ichava Laravel icon ecosystem: 9,072 SVGs across `regular` (1,512), `thin` (1,512), `light` (1,512), `bold` (1,512), `fill` (1,512), `duotone` (1,512), vendored from `@phosphor-icons/core` 2.1.1.
 
